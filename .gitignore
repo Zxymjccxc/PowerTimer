@@ -1,0 +1,21 @@
+# Local bootstrap tools (not part of the project)
+.bootstrap/
+
+# Build and test artifacts
+dist/*
+!dist/PowerTimer.exe
+
+# Logs and temporary files
+*.log
+*.tmp
+*.user
+*.suo
+*.pdb
+*.cache
+
+# Editors / IDEs
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
